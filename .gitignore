@@ -1,0 +1,11 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Netlify CLI
+.netlify/
+
+# Python
+__pycache__/
